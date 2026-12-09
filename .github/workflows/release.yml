@@ -78,6 +78,7 @@ jobs:
     uses: RimWorks/mod-ci/.github/workflows/publish.yml@v5
     permissions:
       contents: read
+      actions: read
     secrets:
       STEAM_USERNAME: ${{ secrets.STEAM_USERNAME }}
       STEAM_PASSWORD: ${{ secrets.STEAM_PASSWORD }}
