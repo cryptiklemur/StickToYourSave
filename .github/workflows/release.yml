@@ -87,6 +87,7 @@ jobs:
     with:
       version: ${{ needs.release.outputs.version }}
       zip-artifact: release-zips
+      steam-runner: rimworld
       discord-mod-name: Stick To Your Save
       discord-workshop-id: '3765032020'
       discord-embed-color: 95A5A6
