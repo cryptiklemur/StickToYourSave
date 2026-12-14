@@ -19,7 +19,7 @@
     <UseGameDlls Condition="'$(GameManagedDir)' != '' and Exists('$(GameManagedDir)/Assembly-CSharp.dll')">true</UseGameDlls>
     <RimRefVersion Condition="'$(GameVersion)' == '1.5'">1.5.4409</RimRefVersion>
     <RimRefVersion Condition="'$(GameVersion)' == '1.7'">1.7.4977-alpha.1</RimRefVersion>
-    <RimRefVersion Condition="'$(RimRefVersion)' == ''">1.6.4871</RimRefVersion>
+    <RimRefVersion Condition="'$(RimRefVersion)' == ''">1.7.5028</RimRefVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Concord.Ref" Version="0.33.1" PrivateAssets="all" />
